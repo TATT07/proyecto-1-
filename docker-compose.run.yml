@@ -1,0 +1,6 @@
+version: '3.8'
+services:
+  app:
+    image: tatt07/project1-minimal:latest
+    ports:
+      - "8081:80"
