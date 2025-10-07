@@ -47,7 +47,7 @@ Copiar código
 
 Formato general de respuesta:
 
-```json
+
 {
   "code": 200,
   "data": [... o {}],
@@ -158,22 +158,3 @@ Conversión completed (frontend) ↔ isCompleted (API)
 Mensajes simples de error/éxito
 
 Código limpio y minimalista
-
-📸 Pantallazos que se deben incluir en el reporte
-GET /todos en Network (response)
-
-POST /todos request + response
-
-PUT /todos/{id} request + response
-
-DELETE /todos/{id} request + response
-
-Consola mostrando console.log(...) de fetch
-
-docker images o build en consola
-
-Imagen en DockerHub (tatt07/project1-minimal)
-
-Repo GitHub mostrando estructura
-
-Vista responsive (mobile + desktop)
